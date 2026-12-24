@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pondz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "ambient",
+    "chords",
+    "generative",
+    "touch",
+    "pads",
+    "choir",
+    "granular",
+    "polyphonic"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
